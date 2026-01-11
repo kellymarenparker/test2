@@ -1,0 +1,129 @@
+# ======================
+# NOVEMBER 8
+# ======================
+Nov 8,game,Alex G,Mikey B,s
+Nov 8,game,Alex G,Mikey B,s
+Nov 8,game,Alex G,Chris B,s
+Nov 8,game,Katherine F,Chris B,d
+Nov 8,game,Jodi H,Chris B,d
+Nov 8,game,Sid S,Ira D,d
+Nov 8,game,Ira D,Roxy N,d
+Nov 8,game,Sid S,Eric D,d
+Nov 8,sympathy,Brad J
+Nov 8,sympathy,Mikey B
+
+# ======================
+# NOVEMBER 15
+# ======================
+Nov 15,game,Brandon Y,Eddie H,s
+Nov 15,game,Mikey B,David F,s
+Nov 15,game,Mikey B,David F,s
+Nov 15,game,Katherine F,Derek J,d
+Nov 15,game,Eddie H,Eric D,d
+Nov 15,game,Eddie H,Chris B,d
+Nov 15,game,Sid S,Chris B,d
+Nov 15,game,Derek J,Chris B,d
+Nov 15,game,Brandon Y,Eric D,d
+Nov 15,sympathy,David F
+Nov 15,sympathy,Ira D
+
+# ======================
+# NOVEMBER 22
+# ======================
+Nov 22,game,Sid S,Mikey B,d
+Nov 22,game,Jodi H,EDR,d
+Nov 22,game,Eddie H,Ira D,d
+Nov 22,game,Eric D,EDR,d
+Nov 22,game,David G,Eddie H,d
+Nov 22,game,Mikey B,EDR,d
+Nov 22,game,Eric D,David G,d
+
+# ======================
+# NOVEMBER 29
+# ======================
+Nov 29,game,Alex G,Derek J,d
+Nov 29,game,Alex G,Ira D,d
+Nov 29,game,Alex G,Mikey B,d
+Nov 29,game,Eric D,Brad J,d
+Nov 29,game,Sid S,Brad J,d
+Nov 29,sympathy,David G
+
+# ======================
+# DECEMBER 6
+# ======================
+Dec 6,game,Derek J,Eric P,s
+Dec 6,game,Derek J,Mikey B,s
+Dec 6,game,Alex G,Jon N,d
+Dec 6,game,Alex G,Eddie H,d
+Dec 6,game,Jon N,Eddie H,d
+Dec 6,game,David F,Eric D,d
+Dec 6,game,David F,Brandon Y,d
+Dec 6,game,Sid S,Mikey B,d
+Dec 6,sympathy,Ira D
+
+# ======================
+# DECEMBER 13
+# ======================
+Dec 13,game,EDR,Mikey B,d
+Dec 13,game,EDR,Chris B,d
+Dec 13,game,Katherine F,Andrew H,d
+Dec 13,game,Katherine F,Eric D,d
+Dec 13,game,Katherine F,Mikey B,d
+Dec 13,game,Jana C,Eric D,d
+Dec 13,game,Sid S,Derek J,d
+Dec 13,game,Sid S,Eric D,d
+Dec 13,sympathy,Ira D
+Dec 13,sympathy,Derek J
+Dec 13,sympathy,Eddie H
+Dec 13,sympathy,Amy L
+
+# ======================
+# DECEMBER 20
+# ======================
+Dec 20,game,Andrew H,Eric D,d
+Dec 20,game,Andrew H,Mikey B,d
+Dec 20,game,Steve M,Eddie H,d
+Dec 20,game,Steve M,Amy L,d
+Dec 20,game,Ira D,Eddie H,d
+Dec 20,game,Mikey B,Sid S,d
+Dec 20,sympathy,John R
+Dec 20,sympathy,Derek J
+Dec 20,sympathy,Katherine F
+Dec 20,sympathy,Scott U
+Dec 20,sympathy,Brad J
+Dec 20,sympathy,David F
+
+# ======================
+# DECEMBER 27
+# ======================
+Dec 27,game,Andrew H,Alex G,d
+Dec 27,game,Andrew H,Eric P,d
+Dec 27,game,Alex G,Eric P,d
+Dec 27,game,Jodi H,Eric P,d
+Dec 27,game,Jodi H,Brandon Y,d
+Dec 27,game,Jodi H,David G,d
+Dec 27,game,Mikey B,EDR,d
+Dec 27,game,Scott U,Brandon Y,d
+Dec 27,sympathy,John R
+Dec 27,sympathy,Amy L
+Dec 27,sympathy,Brad J
+
+# ======================
+# JANUARY 3
+# ======================
+Jan 3,game,Brandon Y,Derek J,d
+Jan 3,game,Brandon Y,Sid S,d
+Jan 3,game,Brandon Y,Brad J,d
+Jan 3,game,EDR,Sid S,d
+Jan 3,game,Mikey B,Chris B,d
+Jan 3,game,Andrew H,Chris B,d
+Jan 3,game,Jessy R,Brad J,d
+Jan 3,game,Jessy R,Alex G,d
+
+# ======================
+# BONUS / AWESOMENESS
+# ======================
+Season,bonus,Brandon Y,2
+Season,bonus,Chris B,2
+Season,bonus,David G,2
+Season,bonus,Katherine F,2

@@ -1,0 +1,84 @@
+
+
+body {
+    font-family: Tahoma, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    /* background-color: rgb(236, 249, 253); */
+    padding-bottom: 40 px;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.5),
+            rgba(255, 255, 255, 0.5)
+        ),
+        url("jigglypuff.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color:rgb(0, 0, 0);
+}
+
+a:visited {
+    color: black;
+}
+
+a:hover {
+    color:blue;
+}
+
+a:active {
+    color:blue;
+}
+
+.click {
+    color:yellow;
+}
+
+#playerDetails {
+    display:none;
+    margin-top:5px; 
+    padding-left: 30px; 
+    padding-right: 30px; 
+    border:1px solid #215cff; 
+    border-radius:5px; 
+    background-color:#f5f7fa;
+}
+
+h2 {
+    text-align: center;
+}
+
+.playerSelected {
+    font-weight:bold;
+    background-color: #ffe08a;
+    padding:2px 6px;
+    border-radius:4px;
+}
+
+.playerNameDoubles {
+    color:#3072ac;
+}
+
+.playerNameSingles {
+    color: #592b96;
+}
+
+a.p2Doubles {
+    background-color:#bde0fe;
+}
+
+a.p2Singles {
+    background-color:#bbb4db;
+}
